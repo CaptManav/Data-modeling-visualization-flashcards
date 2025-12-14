@@ -1,0 +1,74 @@
+What are 'design choices' in the context of data visualization?,"They are the deliberate decisions made when selecting visual elements to communicate data accurately, clearly, and effectively."
+Which type of chart is best suited for comparing values across different categories?,A bar chart is best for comparison.
+What is the primary purpose of using a line chart in data visualization?,A line chart is used to show a trend over time.
+"To visualize the relationship or correlation between two variables, which chart type should be used?",A scatter plot is used to show a relationship between variables.
+When is it appropriate to use a pie chart for visualization?,"A pie chart should be used to show proportions of a whole, but only for a limited number of categories."
+What is data encoding in data visualization?,"It is the process of mapping data values to visual properties like position, length, size, or color."
+"According to accuracy, which visual variable is considered the most accurate for data encoding?",Position is the most accurate visual variable.
+List the common visual encodings in decreasing order of accuracy.,The order is Position > Length > Area > Color.
+"In color selection for data visualization, a _____ color scale goes from a light shade to a dark shade, representing magnitude.",sequential
+What type of color palette uses two contrasting colors with a neutral midpoint and is suitable for showing deviation from a central value?,A diverging color palette is used for this purpose.
+What is a critical rule for designing the axis of a bar chart to avoid misleading interpretations?,"The axis, particularly the value axis, should always start at zero."
+What is the primary principle behind reducing visual clutter in a chart?,"The principle is to remove any visual element that does not convey information, maximizing the 'data ink' ratio."
+How should design choices differ for an exploratory visualization versus a presentation-focused one?,"Exploratory visualizations can be detailed and interactive, while presentation visualizations must be simple, focused, and clean."
+"What is the main purpose of interactivity (e.g., zoom, filters, tooltips) in digital visualizations?","Interactivity should aid insight and enhance understanding, not distract the user."
+What is the fundamental role of 'graphics' in data visualization?,"Graphics convert abstract numbers into visual forms like charts and plots, making patterns and trends visible at a glance."
+What is the fundamental role of 'computing' in data visualization?,"Computing provides the power to handle large datasets, perform fast processing, and enable interactive features."
+What are exploratory graphics used for in data visualization?,"They are visual tools used to discover patterns, trends, relationships, and anomalies in data without prior assumptions."
+What is statistical historiography in the context of data visualization?,It is the study of the historical development of statistical graphics and how visual methods have evolved over time.
+"The process of removing or correcting errors, duplicates, and inconsistencies in a dataset is known as _____.",data cleaning
+What is the purpose of data transformation in the data handling process?,"It involves converting data into a suitable format for visualization, such as through scaling, aggregation, or encoding."
+What is data integration in the context of preparing data for visualization?,"It is the process of combining data from multiple sources into a single, unified dataset."
+"Why is data reduction, such as sampling or filtering, often necessary before visualization?",It is needed because large datasets can slow down rendering and reduce the clarity of a visualization.
+"What is the final step in the data handling pipeline before visualization, which involves range and consistency checks?",Data validation is the final step to ensure data accuracy.
+"What type of visualization is used to show the spread, frequency, and variability of data, often using a histogram or box plot?",Distribution visualizations are used for this purpose.
+"What type of visualization is used to show how individual parts contribute to a whole, such as a pie chart or stacked bar chart?",Composition (or part-to-whole) visualizations are used for this.
+"To represent data across geographic locations, one would use a _____ visualization, such as a choropleth map.",geographical (or spatial)
+What is the purpose of hierarchical visualizations like tree diagrams or treemaps?,They are used to show parent-child relationships and structured levels clearly.
+What is the role of computational statistics in data visualization?,"It involves using algorithms and computing power to analyze, model, and summarize data to support effective visualization."
+"In computational statistics, what technique helps reveal hidden patterns by reducing the complexity of high-dimensional data?",Techniques like clustering or Principal Component Analysis (PCA) help detect patterns.
+"In Matplotlib, what is the primary function for creating a line plot?",The `plot()` function is used to create a line plot.
+Which Matplotlib functions are used to create bar charts?,The `bar()` (vertical) and `barh()` (horizontal) functions are used.
+"What category of Matplotlib functions, including `figure()` and `subplots()`, controls the overall canvas and plotting area?",Figure and Axes Control Functions are used for this.
+"In Matplotlib, what do the `xlabel()` and `ylabel()` functions do?","They set the labels for the x-axis and y-axis, respectively."
+Which Matplotlib function is used to save a plot to an image file like PNG or PDF?,The `savefig()` function is used to save the plot.
+What is the primary goal of effective graph layout techniques?,"The goal is to position nodes and edges to clearly reveal the graph's structure, reduce clutter, and improve readability."
+"Which graph layout technique arranges nodes in layers, making it suitable for flowcharts and organizational structures?",The hierarchical (or layered) layout technique.
+The _____ layout technique is based on a physical simulation where nodes repel each other and edges act like springs.,force-directed
+What is the main advantage of a force-directed layout for visualizing networks?,It naturally reveals clusters and communities within the network.
+In which layout technique are all nodes placed on the circumference of a circle?,The circular layout technique.
+What is Multidimensional Scaling (MDS)?,It is a statistical technique that represents high-dimensional data in a lower-dimensional space while preserving the pairwise distances between points.
+What is the primary input for a force-directed layout algorithm?,The input is the nodes and edges of a graph.
+What is the primary input for a Multidimensional Scaling (MDS) algorithm?,The input is a distance or similarity matrix between data points.
+"Force-directed layouts emphasize graph structure and connectivity, whereas Multidimensional Scaling (MDS) emphasizes _____.",similarity and distance preservation
+What is the purpose of reshaping and pivoting data?,These operations reorganize a dataset's structure to make it suitable for a specific type of visualization or analysis.
+Pivoting is particularly useful for creating which types of charts?,It is useful for creating grouped bar charts and multi-line plots for easy comparison.
+"A _____ is a graph where vertices can be divided into two disjoint sets, and edges only connect vertices from different sets.",bipartite graph
+What is a key property of a bipartite graph related to its cycles?,A bipartite graph contains no odd-length cycles.
+What real-world problem are bipartite graphs commonly used to model and solve?,"They are commonly used for matching problems, such as matching job seekers to jobs."
+"In a recommendation system, how can a bipartite graph be used?","It can model the relationship between two sets, such as users and the movies they have rated."
+"The process of cleaning, transforming, and preparing raw data into a usable format is called _____.",data wrangling
+What is the Pulling Under Constraints (PUC) model in graph layout?,It is a technique where nodes are positioned by attractive forces while satisfying geometric or structural constraints.
+What is data aggregation?,"It is the process of combining multiple data values into a summary form using functions like sum, mean, or count."
+What are the three core steps of the group-by mechanics technique?,"The steps are to partition data into groups, apply an aggregation function to each group, and generate an aggregated dataset."
+"The _____ strategy involves splitting data into groups, applying an operation to each group, and then combining the results.",Split-Apply-Combine
+What is cross tabulation (or a contingency table) used for?,It is used to summarize the relationship between two or more categorical variables by displaying their frequencies in a table.
+What is a time series?,A time series is a sequence of data points recorded at regular time intervals to analyze trends over time.
+What are the four main components of a time series?,"The components are trend, seasonality, cyclic variation, and an irregular component."
+A _____ is a data summarization tool that reorganizes and aggregates data by grouping values across rows and columns.,pivot table
+"In time-based data analysis, what does the term 'Periods' represent?","Periods represent fixed time intervals like days, months, quarters, or years."
+What is data reconstruction?,"It is the process of rebuilding or approximating original data from a transformed, reduced, or incomplete form."
+What is the difference between exact and approximate data reconstruction?,"Exact reconstruction recovers the original data perfectly, while approximate reconstruction uses estimation and involves some information loss."
+Reconstructing data after dimensionality reduction using PCA is an example of _____ data reconstruction.,approximate
+What type of bodily information do PET (Positron Emission Tomography) images visualize?,"PET images visualize metabolic and biochemical activity (function), rather than anatomical structure."
+How does PET imaging work in principle?,"A radioactive tracer is injected, emits radiation, and detectors capture signals which are then computationally reconstructed into an image."
+What is multi-modal visualization in the context of medical imaging?,"It is the combination of images from different modalities, such as PET (function) with CT (structure), to enhance diagnostic insight."
+What physical principle do ultrasound images use to visualize internal body structures?,They use high-frequency sound waves and the echoes that reflect off internal tissues.
+What does color represent in a Doppler ultrasound visualization?,Color represents the direction and velocity of blood flow.
+What is DbSchema Pro Modeler?,"It is a visual database design tool used to design, document, and visualize database schemas interactively."
+The process where a tool like DbSchema Pro or ER/Studio imports an existing database to automatically generate a visual diagram is called _____.,reverse engineering
+What is an SQL Database Modeler primarily used for?,"It is used to design, visualize, and manage SQL database structures graphically."
+What is ER/Studio?,"ER/Studio is a professional data modeling tool used to create, visualize, and manage entity-relationship (ER) models and database schemas."
+"ER/Studio supports conceptual, logical, and _____ levels of data modeling.",physical
+What is the main advantage of Magnetic Resonance Imaging (MRI) over CT scans or X-rays?,MRI does not use ionizing radiation and provides excellent contrast for soft tissues.
+How is an MRI image created?,"It uses strong magnetic fields and radio waves to align and then disturb hydrogen atoms, creating signals that are processed into an image."
